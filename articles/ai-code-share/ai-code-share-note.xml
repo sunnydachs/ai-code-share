@@ -13,13 +13,13 @@
   <title>note import</title>
   <link>https://note.com/sunnydachs</link>
   <description>note import</description>
-  <pubDate>Thu, 17 Dec 2026 08:14:16 +0000</pubDate>
+  <pubDate>Thu, 17 Dec 2026 08:54:48 +0000</pubDate>
   <language>ja</language>
   <wp:wxr_version>1.2</wp:wxr_version>
   <item>
     <title>AIが書いた割合は、測り方で変わる？</title>
     <link>https://note.com/sunnydachs</link>
-    <pubDate>Thu, 17 Dec 2026 08:14:16 +0000</pubDate>
+    <pubDate>Thu, 17 Dec 2026 08:54:48 +0000</pubDate>
     <dc:creator><![CDATA[sunnydachs]]></dc:creator>
     <category domain="category" nicename="dev"><![CDATA[dev]]></category>
     <guid isPermaLink="false">note-import-ai-code-share-note</guid>
@@ -31,6 +31,8 @@
 <p>0.00%の答えと2.43%の答えが同時に出てきます。</p>
 <p>私は自分の英語学習用リポジトリ（57コミット）で、</p>
 <p>2つのツールと、自分の書き直した実装で測りました。</p>
+<p>測ったコードと生出力は公開しています。</p>
+<p><a href="https://github.com/sunnydachs/ai-code-share">https://github.com/sunnydachs/ai-code-share</a></p>
 <h2>3つのツールが、同じリポジトリを測った</h2>
 <p>1つ目は git のメタデータを見るツール（causari 0.5.0）です。</p>
 <p>AIの署名や bot 作者の痕跡を探します。</p>
@@ -117,8 +119,8 @@
 ]]></content:encoded>
     <excerpt:encoded><![CDATA[]]></excerpt:encoded>
     <wp:post_id>1</wp:post_id>
-    <wp:post_date>2026-12-17 08:14:16</wp:post_date>
-    <wp:post_date_gmt>2026-12-17 08:14:16</wp:post_date_gmt>
+    <wp:post_date>2026-12-17 08:54:48</wp:post_date>
+    <wp:post_date_gmt>2026-12-17 08:54:48</wp:post_date_gmt>
     <wp:comment_status>open</wp:comment_status>
     <wp:ping_status>open</wp:ping_status>
     <wp:post_name>ai-code-share-note</wp:post_name>
