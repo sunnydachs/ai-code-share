@@ -1,0 +1,14 @@
+# local environments and one-off downloads
+.venv/
+bin/
+*.xlsx
+__pycache__/
+*.pyc
+
+# raw run directory (contains local paths); the sanitized copies live in results/
+out/
+
+# scratch probes
+draft-test.md
+vdlj_general.json
+xl.py

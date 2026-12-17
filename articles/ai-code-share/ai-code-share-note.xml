@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Full-field note WXR import template: copy field-for-field, replace the
+     REPLACE_ placeholders. A minimal item (fewer fields) fails note's importer
+     with a generic error — keep every field in this order. pubDate is RFC2822
+     with a +0000 offset, e.g. Sat, 26 Sep 2026 02:01:10 +0000. -->
+<rss version="2.0"
+  xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title>note import</title>
+  <link>https://note.com/sunnydachs</link>
+  <description>note import</description>
+  <pubDate>Thu, 17 Dec 2026 07:37:52 +0000</pubDate>
+  <language>ja</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <item>
+    <title>AIが書いた割合は、測り方で変わる？</title>
+    <link>https://note.com/sunnydachs</link>
+    <pubDate>Thu, 17 Dec 2026 07:37:52 +0000</pubDate>
+    <dc:creator><![CDATA[sunnydachs]]></dc:creator>
+    <category domain="category" nicename="dev"><![CDATA[dev]]></category>
+    <guid isPermaLink="false">note-import-ai-code-share-note</guid>
+    <description></description>
+    <content:encoded><![CDATA[
+<p>「AIが書いたコード、何パーセント？」と聞かれても、</p>
+<p>答えは一意ではありませんでした。</p>
+<p>同じリポジトリに対して、0.00%の答えと2.43%の答えが</p>
+<p>同時に出てきました。</p>
+<p>私は自分の英語学習用リポジトリ（57コミット）で、</p>
+<p>2つのツールと、自分の書き直した実装で測りました。</p>
+<h2>3つのツールが、同じリポジトリを測った</h2>
+<p>1つ目は git のメタデータを見るツール（causari 0.5.0）です。</p>
+<p>AIの署名や bot 作者の痕跡を探します。</p>
+<p>結果は「AI-tagged: none detected」でした。</p>
+<p>これは0%という意味ではありません。UNKNOWNです。</p>
+<p>ツールを作った側が、その旨を出力の中に明記しています。</p>
+<p>「人間の手で書いたという証明にはならない」と。</p>
+<p>2つ目はセッションログと git blame を突き合わせる</p>
+<p>ツール（aishare 0.1.0）です。</p>
+<p>git blame とは、各行がどのコミットで書かれたかを示す機能です。</p>
+<p>結果は772行 / 31,783行 = 2.43%でした。</p>
+<p>分けると、ログ経由772行、コミットの署名経由0行です。</p>
+<p>3つ目は、2つ目と同じ公開ルールを自分で書き直したものです。</p>
+<p>結果は772行 / 31,783行 = 2.43%で、完全一致しました。</p>
+<pre><code>同じ HEAD、同じ 57 コミット
+          │
+          ├─ ツールA（gitのメタデータ）  ──&gt; none detected（UNKNOWN）
+          ├─ ツールB（セッションログ突合）──&gt; 772行 / 2.43%
+          └─ ツールC（自分で書き直した同規則）──&gt; 772行 / 2.43%</code></pre>
+<h2>何だけを証拠として数えるかで、数字が変わる</h2>
+<p>ツールBとツールCは、書き手の証拠をどう拾うかで</p>
+<p>数字が変わります。</p>
+<ul><li>R1 明示の apply_patch 呼び出しだけ: 0行（0.00%）</li><li>R2 ＋ シェル経由で渡されたパッチ: 772行（2.43%）</li><li>R3 ＋ JavaScript 経由で呼ばれるパッチ: 772行（2.43%）</li><li>緩い版（読み取り込みで現れた行も数える）: 6,837行（19.5%）</li></ul>
+<p>R1 しか見ない実装は、0行になります。</p>
+<p>取り込まれたパッチは、R1が7件、R2が274件、R3が91件です。</p>
+<p>比べる基準の数も3種類ありました。31,783行（実質的な行だけ）、</p>
+<p>35,059行（空行を除いた全行）、9,040行（コード拡張子だけ）。</p>
+<p>数字だけを並べると可比になりません。</p>
+<p>基準の数と窓の定義を一緒に書かなければ、数字は伝わりません。</p>
+<p>&gt; 割合を決めるのは、測る道具ではなく、</p>
+<p>&gt; 証拠をどこまで拾うかです。</p>
+<p>前の記事は「判定者を替えるとprecisionが動く」という話でした。</p>
+<p>今回は数える側、つまり証拠の窓を替えます。</p>
+<p><a href="https://note.com/sunnydachs/n/nb7d77b4f7dd2">https://note.com/sunnydachs/n/nb7d77b4f7dd2</a></p>
+<h2>772行は、1ファイルに全部入っていた</h2>
+<p>772行の100%は live_coach.py の1ファイルでした。</p>
+<p>リポジトリ全体の「2.4%」は、実質1ファイルぶんの量です。</p>
+<p>コード全体に均した比率ではありません。</p>
+<p>「AIが書いた割合2.4%」だけ語ると、</p>
+<p>中身の全部が1ファイルに隠れていて、</p>
+<p>残りは人間が書いたように見えるだけです。</p>
+<h2>履歴を書き換えると、証拠は黙って消える</h2>
+<p>git のメタデータを見るツールには、もう1つ弱点があります。</p>
+<p>まず、AIの署名を付けたコミットを作りました。</p>
+<p>2行だけのテスト用リポジトリです。</p>
+<p>ツールの出力は「1 commits, 2 introduced, 2 survived」でした。</p>
+<p>次に、同じコードを1バイトも変えずに、</p>
+<p>署名だけを消して履歴を書き換えました。</p>
+<p>すると出力は「none detected」に変わりました。</p>
+<p>コードは同じです。エラーも警告も出ません。</p>
+<p>つまり「AIが書いた証拠」は、あとから貼れません。</p>
+<h2>自分で試す手順と、測っていないこと</h2>
+<p>1. 追跡ファイルを数えて、対象を1つに絞る</p>
+<p>2. ツールを2つ以上入れ、バージョンを控えてから走らせる</p>
+<p>3. 数字の横には「どの証拠を数えたか」を必ず書く</p>
+<p>4. 基準の数（実質行 / 全非空行 / コード行）も一緒に書く</p>
+<p>手順は3番と4番だけです。</p>
+<p>「AIが書いたのか」ではなく、</p>
+<p>「何を証拠として数えるか」を先に決める。</p>
+<p>使ったのは、次の2つの既存ツールです。</p>
+<p><a href="https://github.com/croviatrust/causari">https://github.com/croviatrust/causari</a></p>
+<p><a href="https://pypi.org/project/aishare/">https://pypi.org/project/aishare/</a></p>
+<p>同じ手順で試すときは、次のようにします。</p>
+<pre><code class="language-bash">pip install aishare==0.1.0
+# causari 0.5.0 は公式リリースの実行ファイルを置いてから audit を実行</code></pre>
+<p>数える範囲は、aishare の既定の期間（年初から実行日）でした。</p>
+<p>1つの行を「AIが書いた」と見なす条件は3つです。</p>
+<ul><li>セッションログの書き込み記録に、同じファイルのその行がある</li><li>その行が HEAD に残っている</li><li>書き込み時刻が、その行を入れたコミットより前（120秒の余裕つき）</li></ul>
+<p>対象は1リポジトリ、57コミットです。</p>
+<p>一般の「AI使用率」として外挿はしません。</p>
+<p>行の一致は、内容が同じという判定です。</p>
+<p>実行して動き方が違えば、という判定ではありません。</p>
+<p>このリポジトリに残っていたのは、1種類のエージェントのログだけでした。</p>
+<p>別のエージェントのログが入っていれば、数は減る方向です。</p>
+<p>AIが書いた割合を語るときは、</p>
+<p>どの窓の数字かを一緒に語ってください。</p>
+<p>数字だけでは、何を数えた証拠は分かりません。</p>
+<p>※個人開発のOSSのため、動作を保証するものではありません。ご利用は自己責任でお願いします。不具合や改善案はissueで教えてもらえると嬉しいです。</p>
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>1</wp:post_id>
+    <wp:post_date>2026-12-17 07:37:52</wp:post_date>
+    <wp:post_date_gmt>2026-12-17 07:37:52</wp:post_date_gmt>
+    <wp:comment_status>open</wp:comment_status>
+    <wp:ping_status>open</wp:ping_status>
+    <wp:post_name>ai-code-share-note</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+  </item>
+</channel>
+</rss>

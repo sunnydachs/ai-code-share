@@ -1,0 +1,14 @@
+{
+  "repo": "<repo>",
+  "sessions_total": 2000,
+  "sessions_in_repo": 1788,
+  "sessions_with_repo_content": 1788,
+  "distinct_session_lines": 109454,
+  "head_lines_total": 35059,
+  "head_code_lines": 9040,
+  "matched_head_lines": 6837,
+  "matched_head_lines_code_only": 3071,
+  "matched_unique_in_file": 4022,
+  "pct_all_lines": 19.5,
+  "pct_code_lines": 33.97
+}

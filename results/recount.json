@@ -1,0 +1,35 @@
+{
+  "repo": "<repo>",
+  "sessions_total": 2000,
+  "sessions_in_repo": 1788,
+  "sessions_with_edits": 1,
+  "distinct_files_touched": 2,
+  "head_lines_total": 35059,
+  "head_code_lines": 9040,
+  "matched_added_lines": 36,
+  "matched_unique_in_file": 35,
+  "pct_all_lines": 0.1,
+  "pct_code_lines": 0.4,
+  "top_cwds": [
+    [
+      "<repo>",
+      1788
+    ],
+    [
+      "/tmp/ponytail-bench/repo_baseline",
+      34
+    ],
+    [
+      "/tmp/ponytail-bench",
+      32
+    ],
+    [
+      "/tmp/ponytail-bench/repo_ponytail",
+      19
+    ],
+    [
+      "<other-project>",
+      13
+    ]
+  ]
+}

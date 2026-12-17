@@ -1,0 +1,40 @@
+{
+  "repo": "<repo>",
+  "sessions_scanned": 2000,
+  "patch_blocks_by_rule": {
+    "R1": 7,
+    "R2": 274,
+    "R3": 91
+  },
+  "indexed_paths_by_rule": {
+    "R1": 3,
+    "R2": 67,
+    "R3": 49
+  },
+  "head_lines_counted_total": 31783,
+  "attributed": {
+    "R1_only": 0,
+    "R1_R2": 772,
+    "R1_R2_R3": 772
+  },
+  "pct": {
+    "R1_only": 0.0,
+    "R1_R2": 2.43,
+    "R1_R2_R3": 2.43
+  },
+  "top_files": {
+    "R1_only": [],
+    "R1_R2": [
+      [
+        "scripts/live_coach.py",
+        772
+      ]
+    ],
+    "R1_R2_R3": [
+      [
+        "scripts/live_coach.py",
+        772
+      ]
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+  blaming files at HEAD: 200/401
+  blaming files at HEAD: 400/401
+∵ causari · AI code survival
+───────────────────────────────────────────────────
+  57 commits analyzed (git metadata only, no setup required)
+
+AI-tagged (metadata matched): none detected
+  No metadata-matched commits. That is not a finding that the repository contains no AI-written lines. UNKNOWN and untagged are commits with no such signal; they are not a finding that a human wrote them.
+  Age-matched gap: unavailable. No AI-tagged lines are included in the measurement, so there is no age comparison. This is not a finding that those commits introduced no lines, and it is not a measured gap of zero.
+Probable AI-assisted: none detected
+
+Baseline: untagged lines of the same repository
+  untagged: 57 commits, 44031 introduced, 42735 survived · 97.1% line-weighted · 91.6% median
+    line age                AI-tagged                 untagged
+      0-30 d                        —       94.3% (52 commits)   (below floor on one side)
+     30-90 d                        —        98.8% (5 commits)   (below floor on one side)
+  Age-matched gap: unavailable. No AI-tagged lines are included in the measurement, so there is no age comparison. This is not a finding that those commits introduced no lines, and it is not a measured gap of zero.
+
+Confidence notes
+  · JSON field `verified` = metadata matched (trailers, bot author, …), not authorship proved
+  · PROBABLE = weak heuristic; may include human-assisted commits
+  · UNKNOWN commits are excluded from headline numbers; they form
+    the untagged baseline (human, inline-completed and untagged-agent code alike)
+  · absent = no introduced lines included in the measurement (generated paths, lockfiles and binaries are excluded), JSON null. Not a measured zero, and not a claim that the commits introduced nothing. 0.0% = included lines of which none survive. An age-matched gap marked unavailable is not a gap of zero.
+  · line-wt = Σ surviving / Σ introduced; capped = same, with each commit
+    weighing at most min(p95 of per-commit introduced lines, 10000 lines);
+    median = median of per-commit rates
+  · Small sample: 0 verified commits (floor 5). Read the figures as counts.
+  · Only lines from AI-tagged commits are measured; inline completions
+    (Copilot, Cursor Tab, …) leave no git trace and are invisible here
+  · blame -w -M -C
+  · A measurement, not a grade: method v6 at https://causari.dev/method
+
+Reading and export
+  · The age-matched gap above is the comparison. An agent row marked below floor is not comparable.
+    Meeting the floor is not a reliability guarantee.
+  · Export: `re audit <target> --json` (counts and commit `4024ae5df4295907384d856b38676937709c6ce9`), `--summary` for Markdown,
+    `--seal` signs those JSON bytes for that commit and method v6. `--badge` and `--card` write SVGs.
+    `re report` reads the local ledger. It does not export this audit.
+  · Stored in `--json` and in `--seal`: the counts, commit `4024ae5df4295907384d856b38676937709c6ce9`, method v6, blame `-w -M -C`,
+    plus coverage flags (shallow, ignore-revs, sample floor). `refs/notes/ai` is not stored.
+    That ref is not part of the commit. Adding or removing it can change the counts while the SHA stays.
+    A repository that has moved has a different commit, and this export does not reproduce it.
+
+  ledger: this audit did not use a ledger. `re report` reads a local ledger and fails in this directory.
+         `re init` creates that ledger. It does not export the audit above.

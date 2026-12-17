@@ -1,0 +1,32 @@
+{
+  "since": 1767193200.0,
+  "until": 1797490296.4314735,
+  "lines": 31783,
+  "ai_lines": 772,
+  "share": 0.0243,
+  "by_agent": {
+    "codex": 772
+  },
+  "months": {
+    "2026-09": {
+      "you": 22691,
+      "codex": 679
+    },
+    "2026-10": {
+      "you": 8320,
+      "codex": 93
+    }
+  },
+  "repos": [
+    {
+      "repo": "<repo>",
+      "lines": 31783,
+      "ai_lines": 772,
+      "by_agent": {
+        "codex": 772
+      },
+      "via_logs": 772,
+      "via_trailers": 0
+    }
+  ]
+}
