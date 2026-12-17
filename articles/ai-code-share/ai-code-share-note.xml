@@ -13,13 +13,13 @@
   <title>note import</title>
   <link>https://note.com/sunnydachs</link>
   <description>note import</description>
-  <pubDate>Thu, 17 Dec 2026 07:37:52 +0000</pubDate>
+  <pubDate>Thu, 17 Dec 2026 07:53:01 +0000</pubDate>
   <language>ja</language>
   <wp:wxr_version>1.2</wp:wxr_version>
   <item>
     <title>AIが書いた割合は、測り方で変わる？</title>
     <link>https://note.com/sunnydachs</link>
-    <pubDate>Thu, 17 Dec 2026 07:37:52 +0000</pubDate>
+    <pubDate>Thu, 17 Dec 2026 07:53:01 +0000</pubDate>
     <dc:creator><![CDATA[sunnydachs]]></dc:creator>
     <category domain="category" nicename="dev"><![CDATA[dev]]></category>
     <guid isPermaLink="false">note-import-ai-code-share-note</guid>
@@ -37,7 +37,8 @@
 <p>結果は「AI-tagged: none detected」でした。</p>
 <p>これは0%という意味ではありません。UNKNOWNです。</p>
 <p>ツールを作った側が、その旨を出力の中に明記しています。</p>
-<p>「人間の手で書いたという証明にはならない」と。</p>
+<p>つまり「AIが書いた行がない」とは言えず、</p>
+<p>「人間の手で書いた」という証明でもない、と明記しています。</p>
 <p>2つ目はセッションログと git blame を突き合わせる</p>
 <p>ツール（aishare 0.1.0）です。</p>
 <p>git blame とは、各行がどのコミットで書かれたかを示す機能です。</p>
@@ -66,7 +67,7 @@
 <p>今回は数える側、つまり証拠の窓を替えます。</p>
 <p><a href="https://note.com/sunnydachs/n/nb7d77b4f7dd2">https://note.com/sunnydachs/n/nb7d77b4f7dd2</a></p>
 <h2>772行は、1ファイルに全部入っていた</h2>
-<p>772行の100%は live_coach.py の1ファイルでした。</p>
+<p>772行の100%は scripts/live_coach.py の1ファイルでした。</p>
 <p>リポジトリ全体の「2.4%」は、実質1ファイルぶんの量です。</p>
 <p>コード全体に均した比率ではありません。</p>
 <p>「AIが書いた割合2.4%」だけ語ると、</p>
@@ -112,8 +113,8 @@
 ]]></content:encoded>
     <excerpt:encoded><![CDATA[]]></excerpt:encoded>
     <wp:post_id>1</wp:post_id>
-    <wp:post_date>2026-12-17 07:37:52</wp:post_date>
-    <wp:post_date_gmt>2026-12-17 07:37:52</wp:post_date_gmt>
+    <wp:post_date>2026-12-17 07:53:01</wp:post_date>
+    <wp:post_date_gmt>2026-12-17 07:53:01</wp:post_date_gmt>
     <wp:comment_status>open</wp:comment_status>
     <wp:ping_status>open</wp:ping_status>
     <wp:post_name>ai-code-share-note</wp:post_name>
