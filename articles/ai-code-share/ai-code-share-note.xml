@@ -13,13 +13,13 @@
   <title>note import</title>
   <link>https://note.com/sunnydachs</link>
   <description>note import</description>
-  <pubDate>Thu, 17 Dec 2026 07:56:36 +0000</pubDate>
+  <pubDate>Thu, 17 Dec 2026 08:07:05 +0000</pubDate>
   <language>ja</language>
   <wp:wxr_version>1.2</wp:wxr_version>
   <item>
     <title>AIが書いた割合は、測り方で変わる？</title>
     <link>https://note.com/sunnydachs</link>
-    <pubDate>Thu, 17 Dec 2026 07:56:36 +0000</pubDate>
+    <pubDate>Thu, 17 Dec 2026 08:07:05 +0000</pubDate>
     <dc:creator><![CDATA[sunnydachs]]></dc:creator>
     <category domain="category" nicename="dev"><![CDATA[dev]]></category>
     <guid isPermaLink="false">note-import-ai-code-share-note</guid>
@@ -56,7 +56,10 @@
 <p>数字が変わります。</p>
 <ul><li>R1 明示の apply_patch 呼び出しだけ: 0行（0.00%）</li><li>R2 ＋ シェル経由で渡されたパッチ: 772行（2.43%）</li><li>R3 ＋ JavaScript 経由で呼ばれるパッチ: 772行（2.43%）</li><li>緩い版（読み取り込みで現れた行も数える）: 6,837行（19.5%）</li></ul>
 <p>R1 しか見ない実装は、0行になります。</p>
-<p>取り込まれたパッチは、R1が7件、R2が274件、R3が91件です。</p>
+<p>取り込まれたパッチは、全セッションでR1が7件、R2が274件、R3が91件です。</p>
+<p>このリポジトリに効いたのは、R2の7件とR3の8件だけでした。</p>
+<p>R3が数えた8件は、追跡されてないファイルへの書き込みでした。</p>
+<p>HEADにないため、残りには数えられません。</p>
 <p>比べる基準の数も3種類ありました。31,783行（実質的な行だけ）、</p>
 <p>35,059行（空行を除いた全行）、9,040行（コード拡張子だけ）。</p>
 <p>数字だけを並べると可比になりません。</p>
@@ -114,8 +117,8 @@
 ]]></content:encoded>
     <excerpt:encoded><![CDATA[]]></excerpt:encoded>
     <wp:post_id>1</wp:post_id>
-    <wp:post_date>2026-12-17 07:56:36</wp:post_date>
-    <wp:post_date_gmt>2026-12-17 07:56:36</wp:post_date_gmt>
+    <wp:post_date>2026-12-17 08:07:05</wp:post_date>
+    <wp:post_date_gmt>2026-12-17 08:07:05</wp:post_date_gmt>
     <wp:comment_status>open</wp:comment_status>
     <wp:ping_status>open</wp:ping_status>
     <wp:post_name>ai-code-share-note</wp:post_name>
