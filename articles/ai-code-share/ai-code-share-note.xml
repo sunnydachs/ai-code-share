@@ -13,13 +13,13 @@
   <title>note import</title>
   <link>https://note.com/sunnydachs</link>
   <description>note import</description>
-  <pubDate>Thu, 17 Dec 2026 07:53:01 +0000</pubDate>
+  <pubDate>Thu, 17 Dec 2026 07:56:36 +0000</pubDate>
   <language>ja</language>
   <wp:wxr_version>1.2</wp:wxr_version>
   <item>
     <title>AIが書いた割合は、測り方で変わる？</title>
     <link>https://note.com/sunnydachs</link>
-    <pubDate>Thu, 17 Dec 2026 07:53:01 +0000</pubDate>
+    <pubDate>Thu, 17 Dec 2026 07:56:36 +0000</pubDate>
     <dc:creator><![CDATA[sunnydachs]]></dc:creator>
     <category domain="category" nicename="dev"><![CDATA[dev]]></category>
     <guid isPermaLink="false">note-import-ai-code-share-note</guid>
@@ -27,8 +27,8 @@
     <content:encoded><![CDATA[
 <p>「AIが書いたコード、何パーセント？」と聞かれても、</p>
 <p>答えは一意ではありませんでした。</p>
-<p>同じリポジトリに対して、0.00%の答えと2.43%の答えが</p>
-<p>同時に出てきました。</p>
+<p>数えるルールが違うと、同じリポジトリに対して</p>
+<p>0.00%の答えと2.43%の答えが同時に出てきます。</p>
 <p>私は自分の英語学習用リポジトリ（57コミット）で、</p>
 <p>2つのツールと、自分の書き直した実装で測りました。</p>
 <h2>3つのツールが、同じリポジトリを測った</h2>
@@ -100,6 +100,7 @@
 <p>数える範囲は、aishare の既定の期間（年初から実行日）でした。</p>
 <p>1つの行を「AIが書いた」と見なす条件は3つです。</p>
 <ul><li>セッションログの書き込み記録に、同じファイルのその行がある</li><li>その行が HEAD に残っている</li><li>書き込み時刻が、その行を入れたコミットより前（120秒の余裕つき）</li></ul>
+<p>これに加えて、自分のコミットが持ち込んだ行だけを数えます。</p>
 <p>対象は1リポジトリ、57コミットです。</p>
 <p>一般の「AI使用率」として外挿はしません。</p>
 <p>行の一致は、内容が同じという判定です。</p>
@@ -113,8 +114,8 @@
 ]]></content:encoded>
     <excerpt:encoded><![CDATA[]]></excerpt:encoded>
     <wp:post_id>1</wp:post_id>
-    <wp:post_date>2026-12-17 07:53:01</wp:post_date>
-    <wp:post_date_gmt>2026-12-17 07:53:01</wp:post_date_gmt>
+    <wp:post_date>2026-12-17 07:56:36</wp:post_date>
+    <wp:post_date_gmt>2026-12-17 07:56:36</wp:post_date_gmt>
     <wp:comment_status>open</wp:comment_status>
     <wp:ping_status>open</wp:ping_status>
     <wp:post_name>ai-code-share-note</wp:post_name>
