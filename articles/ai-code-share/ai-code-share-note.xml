@@ -13,13 +13,13 @@
   <title>note import</title>
   <link>https://note.com/sunnydachs</link>
   <description>note import</description>
-  <pubDate>Fri, 18 Dec 2026 16:10:30 +0000</pubDate>
+  <pubDate>Fri, 18 Dec 2026 16:16:27 +0000</pubDate>
   <language>ja</language>
   <wp:wxr_version>1.2</wp:wxr_version>
   <item>
     <title>AIが書いた割合は、測り方で変わる？</title>
     <link>https://note.com/sunnydachs</link>
-    <pubDate>Fri, 18 Dec 2026 16:10:30 +0000</pubDate>
+    <pubDate>Fri, 18 Dec 2026 16:16:27 +0000</pubDate>
     <dc:creator><![CDATA[sunnydachs]]></dc:creator>
     <category domain="category" nicename="dev"><![CDATA[dev]]></category>
     <guid isPermaLink="false">note-import-ai-code-share-note</guid>
@@ -112,10 +112,6 @@
 <p>実行して動き方が違えば、という判定ではありません。</p>
 <p>このリポジトリに残っていたのは、1種類のエージェントのログだけでした。</p>
 <p>別のエージェントのログが入れば、数は増えるか変わらない方向です。</p>
-<p>訂正（2026-12-19）：最初に書いた1文に誤りがありました。</p>
-<p>「別のエージェントのログが入っていれば、数は減る方向です」と書いていましたが、方向が逆でした。</p>
-<p>別のエージェントのログが増えると、証拠になる行も増えます。</p>
-<p>したがって、数は増えるか変わらない方向です。</p>
 <p>AIが書いた割合を語るときは、</p>
 <p>どの窓の数字かを一緒に語ってください。</p>
 <p>数字だけでは、何を数えた証拠は分かりません。</p>
@@ -123,8 +119,8 @@
 ]]></content:encoded>
     <excerpt:encoded><![CDATA[]]></excerpt:encoded>
     <wp:post_id>1</wp:post_id>
-    <wp:post_date>2026-12-18 16:10:30</wp:post_date>
-    <wp:post_date_gmt>2026-12-18 16:10:30</wp:post_date_gmt>
+    <wp:post_date>2026-12-18 16:16:27</wp:post_date>
+    <wp:post_date_gmt>2026-12-18 16:16:27</wp:post_date_gmt>
     <wp:comment_status>open</wp:comment_status>
     <wp:ping_status>open</wp:ping_status>
     <wp:post_name>ai-code-share-note</wp:post_name>
